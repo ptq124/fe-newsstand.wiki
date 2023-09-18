@@ -1,2 +1,2 @@
-### 뉴스 스탠드 정리 
+### 프로젝트 정리 
 * [프로젝트 1주차](https://github.com/ptq124/fe-newsstand/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
